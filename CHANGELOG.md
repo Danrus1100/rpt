@@ -1,3 +1,1 @@
-- Port to 26.3
-- Port for NeoForge
-- Various bug fixes
+- fix texture swappers on enchanted armor (by [m1kha1lk](https://github.com/Danrus1100/rpt/pull/2)
